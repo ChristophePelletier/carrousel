@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#e9edf2"/>
+<rect x="260" y="38" width="440" height="344" rx="12" fill="#fff" stroke="#26364a" stroke-width="5"/>
+<rect x="300" y="82" width="360" height="8" fill="#d2d8df"/>
+<text x="480" y="155" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#26364a">CONSTITUTION</text>
+<rect x="330" y="190" width="300" height="7" fill="#aeb8c4"/>
+<rect x="330" y="220" width="300" height="7" fill="#aeb8c4"/>
+<rect x="330" y="250" width="260" height="7" fill="#aeb8c4"/>
+<rect x="330" y="280" width="280" height="7" fill="#aeb8c4"/>
+<circle cx="480" cy="335" r="20" fill="#f08a00"/>
+</svg>

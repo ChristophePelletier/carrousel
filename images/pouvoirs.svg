@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="520" viewBox="0 0 560 520">
+<rect width="560" height="520" rx="18" fill="#edf1f5"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="55" width="450" height="105" rx="12" fill="#26364a"/>
+<text x="280" y="118" font-size="27" font-weight="700" fill="#fff">LÉGISLATIF</text>
+<rect x="55" y="207" width="450" height="105" rx="12" fill="#d86f00"/>
+<text x="280" y="270" font-size="27" font-weight="700" fill="#fff">EXÉCUTIF</text>
+<rect x="55" y="359" width="450" height="105" rx="12" fill="#426b58"/>
+<text x="280" y="422" font-size="27" font-weight="700" fill="#fff">JUDICIAIRE</text>
+</g></svg>
