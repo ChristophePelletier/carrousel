@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>POC — carrousel éditorial avec Splide 4</title>
+  <title>POC — carrousel éditorial avec images</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
   <link rel="stylesheet" href="styles.css">
   <script defer src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
@@ -12,125 +12,89 @@
 <body>
   <main class="page">
     <p class="eyebrow">Démonstrateur HTML / CSS / JavaScript</p>
-    <h1>Comprendre les principes constitutionnels</h1>
+    <h1>Un carrousel éditorial avec images</h1>
     <p class="intro">
-      Exemple de carrousel éditorial : chaque panneau peut contenir des titres,
-      des paragraphes, des listes et des liens. Utilisez les boutons pour changer
-      de panneau. Aucun défilement automatique n'est activé.
+      Trois compositions sont proposées : image au-dessus du texte, image à côté du texte,
+      puis texte seul. Utilisez les boutons précédent et suivant pour parcourir les panneaux.
+      Le défilement automatique est désactivé.
     </p>
 
-    <section
-      id="carousel-constitution"
-      class="splide editorial-carousel"
-      aria-label="Principes constitutionnels"
-      aria-roledescription="carrousel"
-    >
+    <section id="carousel-constitution" class="splide editorial-carousel"
+      aria-label="Présentation de principes constitutionnels" aria-roledescription="carrousel">
       <div class="splide__track">
         <ul class="splide__list">
           <li class="splide__slide">
             <article class="slide-card">
-              <p class="slide-kicker">Fiche 1 sur 4</p>
+              <p class="slide-kicker">Modèle 1 — image au-dessus du texte</p>
+              <h2>La Constitution, texte fondateur</h2>
+              <figure class="image-top">
+                <img src="images/constitution.svg"
+                  alt="Illustration d'un document intitulé Constitution, posé sur un bureau."
+                  width="960" height="420">
+                <figcaption>La Constitution fixe l'organisation des pouvoirs publics et garantit des droits et libertés.</figcaption>
+              </figure>
+              <p>
+                La Constitution du 4 octobre 1958 est le texte fondateur de la Ve République.
+                Elle définit les institutions, leurs compétences et leurs relations.
+              </p>
+              <p>
+                Elle s'inscrit dans un ensemble de textes et de principes auxquels renvoie
+                notamment son Préambule.
+              </p>
+            </article>
+          </li>
+
+          <li class="splide__slide">
+            <article class="slide-card">
+              <p class="slide-kicker">Modèle 2 — image à gauche, texte à droite</p>
               <h2>La séparation des pouvoirs</h2>
-              <p>
-                La séparation des pouvoirs est un principe d'organisation des
-                institutions. Elle vise à éviter la concentration de l'ensemble
-                des fonctions publiques entre les mêmes mains.
-              </p>
-              <h3>Le pouvoir législatif</h3>
-              <p>
-                Il discute et vote la loi. En France, le Parlement est composé
-                de l'Assemblée nationale et du Sénat. Il contrôle également
-                l'action du Gouvernement.
-              </p>
-              <h3>Le pouvoir exécutif</h3>
-              <p>
-                Il met en œuvre les lois et conduit la politique de la Nation,
-                dans le cadre défini par la Constitution.
-              </p>
-              <h3>À retenir</h3>
-              <ul>
-                <li>Les pouvoirs ont des fonctions distinctes.</li>
-                <li>Ils disposent aussi de moyens d'action réciproques.</li>
-                <li>Leur équilibre contribue à prévenir l'arbitraire.</li>
-              </ul>
+              <div class="media-text">
+                <figure>
+                  <img src="images/pouvoirs.svg"
+                    alt="Schéma présentant trois blocs distincts : législatif, exécutif et judiciaire."
+                    width="560" height="520">
+                  <figcaption>Trois fonctions institutionnelles distinctes.</figcaption>
+                </figure>
+                <div>
+                  <p>
+                    La séparation des pouvoirs vise à éviter la concentration des fonctions
+                    publiques entre les mêmes mains.
+                  </p>
+                  <h3>Trois fonctions</h3>
+                  <ul>
+                    <li>Le pouvoir législatif vote la loi et contrôle le Gouvernement.</li>
+                    <li>Le pouvoir exécutif conduit la politique de la Nation et met en œuvre les lois.</li>
+                    <li>L'autorité judiciaire exerce ses missions dans le respect de son indépendance.</li>
+                  </ul>
+                </div>
+              </div>
             </article>
           </li>
 
           <li class="splide__slide">
             <article class="slide-card">
-              <p class="slide-kicker">Fiche 2 sur 4</p>
-              <h2>La hiérarchie des normes</h2>
-              <p>
-                Les règles de droit s'inscrivent dans un ordre juridique.
-                Certaines normes doivent respecter celles qui leur sont
-                supérieures. Cette organisation permet de résoudre les conflits
-                entre règles.
-              </p>
-              <h3>La Constitution</h3>
-              <p>
-                Elle se situe au sommet de l'ordre juridique interne. Elle
-                organise les pouvoirs publics et garantit des droits et libertés.
-              </p>
-              <h3>Les lois et les règlements</h3>
-              <p>
-                La loi est votée par le Parlement dans le domaine prévu par la
-                Constitution. Les règlements sont notamment pris par le pouvoir
-                exécutif pour appliquer les lois ou intervenir dans leur propre
-                domaine de compétence.
-              </p>
-              <p>
-                Pour approfondir, consultez le
-                <a href="https://www.conseil-constitutionnel.fr/">site du Conseil constitutionnel</a>.
-              </p>
-            </article>
-          </li>
-
-          <li class="splide__slide">
-            <article class="slide-card">
-              <p class="slide-kicker">Fiche 3 sur 4</p>
-              <h2>Les droits et libertés</h2>
-              <p>
-                Les droits et libertés constitutionnellement garantis
-                bénéficient d'une protection particulière. Ils figurent
-                notamment dans les textes auxquels renvoie le Préambule de
-                la Constitution de 1958.
-              </p>
-              <h3>Quelques exemples</h3>
-              <ul>
-                <li>La liberté d'expression et de communication.</li>
-                <li>La liberté d'association.</li>
-                <li>L'égalité devant la loi.</li>
-                <li>Le droit de mener une vie familiale normale.</li>
-              </ul>
-              <p>
-                Leur exercice peut être encadré par la loi, sous le contrôle
-                du juge, afin de concilier les droits et les exigences d'intérêt
-                général.
-              </p>
-            </article>
-          </li>
-
-          <li class="splide__slide">
-            <article class="slide-card">
-              <p class="slide-kicker">Fiche 4 sur 4</p>
+              <p class="slide-kicker">Modèle 3 — texte seul</p>
               <h2>Le contrôle de constitutionnalité</h2>
               <p>
-                Le contrôle de constitutionnalité consiste à vérifier qu'une
-                norme respecte la Constitution. En France, le Conseil
-                constitutionnel exerce notamment ce contrôle à l'égard des lois.
+                Le contrôle de constitutionnalité consiste à vérifier qu'une norme respecte
+                la Constitution. En France, le Conseil constitutionnel exerce notamment ce
+                contrôle à l'égard des lois.
               </p>
               <h3>Avant la promulgation</h3>
               <p>
-                Dans les conditions prévues par l'article 61 de la Constitution,
-                le Conseil constitutionnel peut être saisi d'une loi avant sa
-                promulgation.
+                Dans les conditions prévues par l'article 61 de la Constitution, le Conseil
+                constitutionnel peut être saisi d'une loi avant sa promulgation.
               </p>
               <h3>La question prioritaire de constitutionnalité</h3>
               <p>
-                Depuis 2010, une personne peut soutenir, à l'occasion d'un
-                procès, qu'une disposition législative porte atteinte aux droits
-                et libertés que la Constitution garantit. C'est la question
-                prioritaire de constitutionnalité, ou QPC.
+                Depuis 2010, une personne peut soutenir, à l'occasion d'un procès, qu'une
+                disposition législative porte atteinte aux droits et libertés que la
+                Constitution garantit. C'est la question prioritaire de constitutionnalité,
+                ou QPC.
+              </p>
+              <p>
+                Pour en savoir plus, consultez le
+                <a href="https://www.conseil-constitutionnel.fr/">site du Conseil constitutionnel</a>.
               </p>
             </article>
           </li>
@@ -138,19 +102,17 @@
       </div>
 
       <div class="carousel-controls" aria-label="Commandes du carrousel">
-        <button class="carousel-button carousel-button--prev" type="button" aria-label="Afficher le panneau précédent">
-          <span aria-hidden="true">←</span>
-        </button>
-        <p class="slide-status" id="slide-status">Panneau 1 sur 4</p>
-        <button class="carousel-button carousel-button--next" type="button" aria-label="Afficher le panneau suivant">
-          <span aria-hidden="true">→</span>
-        </button>
+        <button class="carousel-button carousel-button--prev" type="button" disabled
+          aria-label="Afficher le panneau précédent"><span aria-hidden="true">←</span></button>
+        <p class="slide-status" id="slide-status" aria-live="polite" aria-atomic="true">Panneau 1 sur 3</p>
+        <button class="carousel-button carousel-button--next" type="button"
+          aria-label="Afficher le panneau suivant"><span aria-hidden="true">→</span></button>
       </div>
     </section>
 
     <p class="note">
-      Démonstrateur technique, pas une déclaration de conformité RGAA.
-      Tester le résultat avec clavier, lecteur d'écran et navigateurs cibles.
+      Démonstrateur technique à auditer : il ne constitue pas une déclaration de conformité RGAA ou WCAG.
+      Les textes alternatifs des exemples sont à adapter au rôle réel de chaque image.
     </p>
   </main>
 </body>
